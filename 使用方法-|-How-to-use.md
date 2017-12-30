@@ -1,4 +1,4 @@
-## 使用方法 | How to use
+# 使用方法 | How to use
 | 功能 | 使用方法 |
 |-|-|
 | 获取歌词/翻译 | 输入歌曲ID然后点击”获取歌词“。 |
@@ -13,6 +13,6 @@
 | Submit lyrics/translated lyrics | If there are no lyrics/translated, you can submit them to NetEase Music by clicking "Submit lyrics" or "Submit translated lyrics" (need to login into NetEase Music). |
 | Change language | "Options"->"Language"->choose a language. Need to restart the application to apply the change. Supports English (UK) and Chinese (CN). |
 
-## 截屏 | Screenshots
+# 截屏 | Screenshots
 
 ![163-lyrics-getter_screenshot](https://user-images.githubusercontent.com/25159698/30207008-f88bc1c0-9485-11e7-8921-4da7738f9b43.png)
