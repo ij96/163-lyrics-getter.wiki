@@ -1,4 +1,4 @@
-# 网易云音乐API | Netease Music API
+# 网易云音乐API | NetEase Music API
 
 ## 歌词
 
