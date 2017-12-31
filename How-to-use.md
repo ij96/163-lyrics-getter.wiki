@@ -1,4 +1,7 @@
 # 使用方法 | How to use
+
+适用版本 | Applicable versions: v1.0.0, v1.0.1
+
 | 功能 | 使用方法 |
 |-|-|
 | 获取歌词/翻译 | 输入歌曲ID然后点击”获取歌词“。 |
@@ -12,16 +15,5 @@
 | Save lyrics/translated lyrics | Lyrics can be saved as LRC files by clicking "Save lyrics" or "Save translated lyrics" |
 | Submit lyrics/translated lyrics | If there are no lyrics/translated, you can submit them to NetEase Music by clicking "Submit lyrics" or "Submit translated lyrics" (need to login into NetEase Music). |
 | Change language | "Options"->"Language"->choose a language. Need to restart the application to apply the change. Supports English (UK) and Chinese (CN). |
-
-# 截屏 | Screenshots
-## 最新版本 | Newest version
-版本 | Version: v1.0.1
-
-![163-lyrics-getter-screenshot-v1 0 1](https://user-images.githubusercontent.com/25159698/34457502-13804be0-edaa-11e7-88e0-5fb42838df40.png)
-
-## 旧版本 | Old versions
-版本 | Version: v1.0.0
-
-![163-lyrics-getter_screenshot](https://user-images.githubusercontent.com/25159698/30207008-f88bc1c0-9485-11e7-8921-4da7738f9b43.png)
 
 
